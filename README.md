@@ -2,6 +2,8 @@
 
 A self-contained, client-side color tools web app. No backend, no tracking.
 
+**Live demo:** [aurealis.ca/demos/color-palette](https://aurealis.ca/demos/color-palette)
+
 ## Features
 
 - **Color Picker & Converter** -- live two-way conversion between HEX, RGB, HSL, and OKLCH. Copy any format to clipboard.
@@ -85,3 +87,7 @@ src/
 - generateScheme: all 5 scheme types, color counts, hue relationships
 - export helpers: CSS, JSON, Tailwind output structure
 ```
+
+---
+
+Built by [Gabriel Geronimo](https://github.com/sevenmoonlightsteps) - senior full-stack & applied-AI developer. More tools and live demos at [aurealis.ca](https://aurealis.ca).
